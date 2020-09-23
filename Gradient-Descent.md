@@ -1,4 +1,4 @@
-
+![](https://github.com/amin-amani/DataSci/blob/master/gradientDecent/historical-housing-data-gradient.png)
 
 
 
