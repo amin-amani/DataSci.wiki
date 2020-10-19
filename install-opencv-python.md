@@ -11,6 +11,7 @@ python3.6 -m venv imageproc
 
 ### install
 ```
+sudo apt install cmake
 pip install scikit-build
 pip install opencv-python
 ```
