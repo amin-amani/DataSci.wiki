@@ -25,7 +25,7 @@ cv2.error: OpenCV(4.4.0) /tmp/pip-build-yb8bq3aq/opencv-python/opencv/modules/hi
 ```
 install
 ```
-sudo apt install libgtk2.0-dev and pkg-config
+sudo apt install libgtk2.0-dev  pkg-config
 pip3 install opencv-contrib-python
 ```
 
