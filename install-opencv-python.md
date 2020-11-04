@@ -1,6 +1,7 @@
 ### install python virtual env
 ```
 sudo  apt-get install python3-venv
+sudo apt install python3-pip
 ```
 ### create virtual env
 ```
