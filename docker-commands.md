@@ -125,5 +125,6 @@ Importing a container as an image using the import command creates a new image e
 
 
 
-ref:
+references:
 https://github.com/wsargent/docker-cheat-sheet
+https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes
