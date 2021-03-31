@@ -1,3 +1,8 @@
+install python 3.7
+```
+apt install python3.7 -y
+```
+
 install pip for python 3.7
 ```
 python3.7 -m pip install pip
