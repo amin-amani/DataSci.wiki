@@ -7,7 +7,8 @@ It’s kind of like the sample rate, but instead, what’s measured is the numbe
 Bitrate is used more commonly in a playback/streaming context than a recording one.
 
 ex :
-bitrate
+
+bitrate =sampleRate*bitDept -> 44100*16=705 kbps
 
 references:
 
