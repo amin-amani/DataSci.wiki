@@ -8,7 +8,7 @@ Bitrate is used more commonly in a playback/streaming context than a recording o
 
 ex :
 
-bitrate =sampleRate*bitDept -> 44100*16=705 kbps
+bitrate =sampleRate*bitDept -> 44100  x 16=705 kbps
 
 references:
 
