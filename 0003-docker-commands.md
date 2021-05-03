@@ -124,10 +124,18 @@ docker network create --subnet=192.168.1.1/16 mynet
 Then run the container:
 docker run --net mynet123 --ip 192.168.1.2 (***you can put 3 or 4 or ... instead of 2) -it docker_image_name
 ```
+### Run GUI app in linux docker container on windows host
+
+1-install [vcxsrv](https://sourceforge.net/projects/vcxsrv/)
 
 
+open up windows PowerShell and use these commands:
 
+```
+set-variable -name DISPLAY -value 172.16.2.155:0.0
 
+docker run -ti --rm -e DISPLAY=$DISPLAY nvidia/cuda:10.2-devel-ubuntu18.04
+```
 
 
 
