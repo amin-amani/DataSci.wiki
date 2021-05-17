@@ -116,6 +116,11 @@ Difference between loading a saved image and importing an exported container as 
 Loading an image using the load command creates a new image including its history.
 Importing a container as an image using the import command creates a new image excluding the history which results in a smaller image size compared to loading an image.
 
+### Cleaning Docker Disk Space Usage
+```
+docker rm $(docker ps -a -q)
+```
+
 how to set special IP to our docker container:
 ```
 First creat a network:
@@ -136,8 +141,6 @@ set-variable -name DISPLAY -value 172.16.2.155:0.0
 
 docker run -ti --rm -e DISPLAY=$DISPLAY nvidia/cuda:10.2-devel-ubuntu18.04
 ```
-
-
 
 
 
