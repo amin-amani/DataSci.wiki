@@ -31,3 +31,5 @@ sudo apt install python-rosdep
 sudo rosdep init
 rosdep update
 ```
+useful link (compatiblity):
+https://www.ros.org/reps/rep-0003.html
