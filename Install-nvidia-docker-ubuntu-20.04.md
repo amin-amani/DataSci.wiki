@@ -1,7 +1,7 @@
 ###  Install docker first
 ```
 sudo apt install docker.io
-$ sudo usermod -aG docker SOMEUSERNAME
+sudo usermod -aG docker SOMEUSERNAME
 docker --version
 ```
 ###  Installing nvidia-docker 
