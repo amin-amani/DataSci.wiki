@@ -1,5 +1,5 @@
-we have main.py to test
-create file near your python file neme it to test_main.py
+### simple Unit Test in Python
+Assume we have main.py and we want to test its methods.its is so simple just create test_main.py and write below in file. Attention to file name it should be like test_[your test case].py
 ```
 write these intpo file
 import unittest
