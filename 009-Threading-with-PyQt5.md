@@ -50,10 +50,12 @@ worker = WorkerThread()
 workerThread = QtCore.QThread()
 workerThread.started.connect(worker.run)  # Init worker run() at startup (optional)
 
-# worker.moveToThread(self.workerThread)  # Move the Worker object to the Thread object
+worker.moveToThread(self.workerThread,QtCore.Qt.ConnectionType.DirectConnection)  # Move the Worker object to the Thread object
 player.playCompleted.connect(worker.playFinieshed)
 worker.signalExample.connect(player.play)  # Connect your signals/slots
 workerThread.start()
 # Start the event loop.
 app.exec_()
 ```
+use QtCore.Qt.ConnectionType.DirectConnection in the case of objects lives in different Threads
+
