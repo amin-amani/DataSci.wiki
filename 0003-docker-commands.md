@@ -115,7 +115,10 @@ Difference between loading a saved image and importing an exported container as 
 
 Loading an image using the load command creates a new image including its history.
 Importing a container as an image using the import command creates a new image excluding the history which results in a smaller image size compared to loading an image.
-
+###Remove All exited containers
+```
+docker rm $(docker ps -a -f status=exited -q)
+```
 ### Cleaning Docker Disk Space Usage
 ```
 docker rm $(docker ps -a -q)
