@@ -9,6 +9,6 @@ restart nx server
 
 ```
 
-sudo /usr/NX/bin/nxserver -–restart)
+sudo /usr/NX/bin/nxserver -–restart
 
 ```
