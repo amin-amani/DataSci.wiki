@@ -1,0 +1,1 @@
+sudo /usr/NX/bin/nxserver –restart)
