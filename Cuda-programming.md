@@ -1,6 +1,6 @@
 A stream in CUDA is a sequence of operations that execute on the device in the order in which they are issued by the host code.
 
-stream types: 1-sefault 2-non default
+stream types: 1-default 2-non default
 
 
 
