@@ -9,7 +9,7 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D WITH_CUBLAS=1 \
 -D WITH_CUDA=OFF \
 -D BUILD_opencv_cudacodec=OFF \
--D WITH_CUDNN=ON \
+-D WITH_CUDNN=OFF \
 -D OPENCV_DNN_CUDA=OFF \
 -D CUDA_ARCH_BIN=7.5 \
 -D WITH_V4L=ON \
@@ -21,12 +21,12 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D OPENCV_ENABLE_NONFREE=ON \
 -D OPENCV_PYTHON3_INSTALL_PATH=~/.virtualenvs/cv/lib/python3.8/site-packages \
 -D PYTHON_EXECUTABLE=~/.virtualenvs/cv/bin/python \
--D OPENCV_EXTRA_MODULES_PATH=/mounted/opencv_contrib-3.0.0/modules \
+-D OPENCV_EXTRA_MODULES_PATH=/mounted/opencv_contrib-3.4.15/modules \
 -D INSTALL_PYTHON_EXAMPLES=OFF \
 -D INSTALL_C_EXAMPLES=OFF \
 -D WITH_LIBV4L=OFF \
 -D WITH_V4AL=OFF \
--D WITH_V4L=ON \
+-D WITH_V4L=OFF \
 -D BUILD_EXAMPLES=OFF ..
 
 ```
