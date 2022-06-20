@@ -19,4 +19,6 @@ print("cuDNN version is :")
 print(torch.backends.cudnn.version())
 print("Arch version is :")
 print(torch._C._cuda_getArchFlags())
+torch.cuda.get_device_name(0)
+
 ```
