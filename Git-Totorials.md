@@ -45,13 +45,13 @@ first go to the new destination branch and use this command
 ```
 git merge jeff/feature2
 ```
-create a new annotated tag 
+## create a new annotated tag 
 
 ``` 
 git tag -a v1.4 -m "my version 1.4"
 ```
 
-delete tag 
+## delete tag 
 
 ```
 git tag -d v1.4-lw
