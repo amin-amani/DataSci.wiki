@@ -1,13 +1,42 @@
 ## what is git?
+
+popular version control softwares:
+1. git 
+1. cvs
+1. svn
+1. Mercurial
+
 ## init repository
+```
+git init .
+```
 ## view repository health
+
+```
+git status
+```
 ## add to stage
+add a specific file
+
+```
+git add main.cpp
+```
+add all files 
 ```
 git add . 
 ```
 ## commit
-## create branch
-## checkout to branch and commits
 
+```
+git commit -m "your message"
+```
+## create a branch
+```
+git checkout -b branchName
+```
+## checkout to branch and commits
+```
+git checkout branchName or commit hash 
+```
 how to handle empty folders we want to keep
 add .gitkeep file inside folder
