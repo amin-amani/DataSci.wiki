@@ -2,6 +2,9 @@
 ## init repository
 ## view repository health
 ## add to stage
+```
+git add . 
+```
 ## commit
 ## create branch
 ## checkout to branch and commits
