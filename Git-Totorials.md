@@ -1,6 +1,12 @@
 ## what is git?
 
-popular version control softwares:
+Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed 
+
+and efficiency. Linus Torvalds, the creator of Linux, took the challenge into his own hands and disappeared over the weekend to emerge the 
+
+following week with Git
+
+popular version control software:
 1. git 
 1. cvs
 1. svn
