@@ -60,4 +60,8 @@ git tag -d v1.4-lw
 
 * how to handle empty folders we want to keep
 
-add .gitkeep file inside folder
+  add .gitkeep file inside folder
+
+* how to remove the big file from commits and branches
+
+  git filter-branch --force --index-filter 'git rm --cached --ignore-unmatch disk.img' --prune-empty --tag-name-filter cat -- --all
