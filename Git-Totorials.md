@@ -50,6 +50,12 @@ create a new annotated tag
 ``` 
 git tag -a v1.4 -m "my version 1.4"
 ```
+
+delete tag 
+
+```
+git tag -d v1.4-lw
+```
 # FAQ
 
 * how to handle empty folders we want to keep
