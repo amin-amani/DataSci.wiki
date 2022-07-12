@@ -38,5 +38,20 @@ git checkout -b branchName
 ```
 git checkout branchName or commit hash 
 ```
-how to handle empty folders we want to keep
+## merge two branch
+
+first go to the new destination branch and use this command
+
+```
+git merge jeff/feature2
+```
+create a new annotated tag 
+
+``` 
+git tag -a v1.4 -m "my version 1.4"
+```
+# FAQ
+
+* how to handle empty folders we want to keep
+
 add .gitkeep file inside folder
