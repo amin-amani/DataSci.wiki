@@ -2,87 +2,101 @@
 
 First of all install update and upgrade your system:
     
-        $ sudo apt update
-        $ sudo apt upgrade
-   
-    
+```
+sudo apt update
+sudo apt upgrade
+```
+      
 Then, install required libraries:
 
 * Generic tools:
 
-        $ sudo apt install build-essential cmake pkg-config unzip yasm git checkinstall
+```
+sudo apt install -y build-essential cmake pkg-config unzip yasm git checkinstall
+```
     
 * Image I/O libs
-    ``` 
-    $ sudo apt install libjpeg-dev libpng-dev libtiff-dev
-    ``` 
+
+``` 
+sudo apt install -y libjpeg-dev libpng-dev libtiff-dev
+``` 
+
 * Video/Audio Libs - FFMPEG, GSTREAMER, x264 and so on.
-    ```
-    $ sudo apt install libavcodec-dev libavformat-dev libswscale-dev libavresample-dev
-    $ sudo apt install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev
-    $ sudo apt install libxvidcore-dev x264 libx264-dev libfaac-dev libmp3lame-dev libtheora-dev 
-    $ sudo apt install libfaac-dev libmp3lame-dev libvorbis-dev
-    ```
+ 
+```
+sudo apt install -y libavcodec-dev libavformat-dev libswscale-dev libavresample-dev
+sudo apt install -y libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev
+sudo apt install -y libxvidcore-dev x264 libx264-dev libfaac-dev libmp3lame-dev libtheora-dev 
+sudo apt install -y libfaac-dev libmp3lame-dev libvorbis-dev
+```
+
 * OpenCore - Adaptive Multi Rate Narrow Band (AMRNB) and Wide Band (AMRWB) speech codec
-    ```
-    $ sudo apt install libopencore-amrnb-dev libopencore-amrwb-dev
-    ```
+
+```
+sudo apt install -y libopencore-amrnb-dev libopencore-amrwb-dev
+```
     
 * Cameras programming interface libs
-    ```
-    $ sudo apt-get install libdc1394-22 libdc1394-22-dev libxine2-dev libv4l-dev v4l-utils
-    $ cd /usr/include/linux
-    $ sudo ln -s -f ../libv4l1-videodev.h videodev.h
-    $ cd ~
-    ```
+
+```
+sudo apt install -y libdc1394-22 libdc1394-22-dev libxine2-dev libv4l-dev v4l-utils
+cd /usr/include/linux
+sudo ln -s -f ../libv4l1-videodev.h videodev.h
+cd ~
+```
 
 * GTK lib for the graphical user functionalites coming from OpenCV highghui module 
-    ```
-    $ sudo apt-get install libgtk-3-dev
-    ```
+```
+sudo apt-get install -y libgtk-3-dev
+```
+
 * Python libraries for python3:
-    ```
-    $ sudo apt-get install python3-dev python3-pip
-    $ sudo -H pip3 install -U pip numpy
-    $ sudo apt install python3-testresources
-    ```
+
+```
+sudo apt-get install python3-dev python3-pip
+sudo -H pip3 install -U pip numpy
+sudo apt install python3-testresources
+```
+
 * Parallelism library C++ for CPU
-    ```
-    $ sudo apt-get install libtbb-dev
-    ```
+
+```
+sudo apt-get install libtbb-dev
+```
+
 * Optimization libraries for OpenCV
-    ```
-    $ sudo apt-get install libatlas-base-dev gfortran
-    ```
+```
+sudo apt-get install libatlas-base-dev gfortran
+```
+
 * Optional libraries:
-    ```
-    $ sudo apt-get install libprotobuf-dev protobuf-compiler
-    $ sudo apt-get install libgoogle-glog-dev libgflags-dev
-    $ sudo apt-get install libgphoto2-dev libeigen3-dev libhdf5-dev doxygen
-    ```
+```
+sudo apt-get install libprotobuf-dev protobuf-compiler
+sudo apt-get install libgoogle-glog-dev libgflags-dev
+sudo apt-get install libgphoto2-dev libeigen3-dev libhdf5-dev doxygen
+```
 
 We will now proceed with the installation (see the Qt flag that is disabled to do not have conflicts with Qt5.0).
 
-    $ cd ~/Downloads
-    $ wget -O opencv.zip https://github.com/opencv/opencv/archive/refs/tags/4.5.2.zip
-    $ wget -O opencv_contrib.zip https://github.com/opencv/opencv_contrib/archive/refs/tags/4.5.2.zip
-    $ unzip opencv.zip
-    $ unzip opencv_contrib.zip
+cd ~/Downloads
+wget -O opencv.zip https://github.com/opencv/opencv/archive/refs/tags/4.5.2.zip
+wget -O opencv_contrib.zip https://github.com/opencv/opencv_contrib/archive/refs/tags/4.5.2.zip
+unzip opencv.zip
+unzip opencv_contrib.zip
     
-    $ echo "Create a virtual environtment for the python binding module (OPTIONAL)"
-    $ sudo pip install virtualenv virtualenvwrapper
-    $ sudo rm -rf ~/.cache/pip
-    $ echo "Edit ~/.bashrc"
-    $ export WORKON_HOME=$HOME/.virtualenvs
-    $ export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
-    $ source /usr/local/bin/virtualenvwrapper.sh
-    $ mkvirtualenv cv -p python3
-    $ pip install numpy
+sudo pip install virtualenv virtualenvwrapper
+sudo rm -rf ~/.cache/pip
+echo "Edit ~/.bashrc"
+export WORKON_HOME=$HOME/.virtualenvs
+export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+source /usr/local/bin/virtualenvwrapper.sh
+mkvirtualenv cv -p python3
+pip install numpy
     
-    $ echo "Procced with the installation"
-    $ cd opencv-4.5.2
-    $ mkdir build
-    $ cd build
+
+cd opencv-4.5.2
+mkdir build
+cd build
     
     cmake -D CMAKE_BUILD_TYPE=RELEASE \
 	-D CMAKE_INSTALL_PREFIX=/usr/local \
