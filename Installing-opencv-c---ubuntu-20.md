@@ -55,7 +55,7 @@ sudo apt-get install -y libgtk-3-dev
 ```
 sudo apt-get install python3-dev python3-pip
 sudo -H pip3 install -U pip numpy
-sudo apt install python3-testresources
+sudo apt install -y python3-testresources
 ```
 
 * Parallelism library C++ for CPU
@@ -492,7 +492,7 @@ Now, the makefile was created succesfully. Before the compilation you must check
 Some users as TAF2 had problems when configuring CUDNN libraries but it was solved and here is the TAF2's proposal, you can also find it in the comments:
 
 ```
-sudo apt install libcudnn7-dev  libcudnn7-doc  libcudnn7 nvidia-container-csv-cudnn
+sudo apt install -y libcudnn7-dev  libcudnn7-doc  libcudnn7 nvidia-container-csv-cudnn
 ```
 
 ```
