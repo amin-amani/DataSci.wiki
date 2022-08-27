@@ -21,3 +21,8 @@ sudo systemctl restart docker
 ```
 docker run --gpus all nvidia/cuda:11.6.0-base-ubuntu20.04 nvidia-smi
 ```
+
+### references
+https://www.server-world.info/en/note?os=Ubuntu_20.04&p=docker&f=1
+
+https://www.server-world.info/en/note?os=Ubuntu_20.04&p=nvidia&f=2
