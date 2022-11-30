@@ -57,11 +57,29 @@ git merge jeff/feature2
 git tag -a v1.4 -m "my version 1.4"
 ```
 
+## list all tags
+
+```
+git tag -l
+```
+
 ## delete tag 
 
 ```
 git tag -d v1.4-lw
 ```
+
+## delete a branch localy
+```
+git branch -d <branch name>
+git branch -d fix/authentication
+```
+## delete a branch remotely
+```
+git push origin <branch name>
+git push origin --delete fix/authentication
+```
+
 # FAQ
 
 * how to handle empty folders we want to keep
