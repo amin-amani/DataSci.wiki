@@ -10,3 +10,8 @@ else
   echo "Using cached directory."
 fi
 ```
+in file myproto.cmake 
+
+change: find_package(Protobuf config REQUIRED)
+
+to: find_package(Protobuf  REQUIRED)
