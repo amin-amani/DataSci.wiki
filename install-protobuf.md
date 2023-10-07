@@ -15,3 +15,6 @@ in file myproto.cmake
 change: find_package(Protobuf config REQUIRED)
 
 to: find_package(Protobuf  REQUIRED)
+
+
+sudo apt install libzxingcore-dev  libyaml-cpp-dev libqt5x11extras5-dev
