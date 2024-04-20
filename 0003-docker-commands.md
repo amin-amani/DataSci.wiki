@@ -28,7 +28,7 @@ mount external address to /srv in docker storage:
 --mount type=bind,source=$HOME,target=/mounted
 ```
 
-sudo docker run  -it --mount type=bind,source=/home/usr/Desktop/app,target=/srv  mozilla
+sudo docker run  -it --mount type=bind,source=$HOME=/srv  mozilla
 ```
 run multiple terminal with same container
 ```
@@ -38,7 +38,7 @@ run with gui support
 ```
 xhost local:root
 
-sudo docker run  -it -e DISPLAY=$DISPLAY  -v /tmp/.X11-unix:/tmp/.X11-unix:rw --mount type=bind,source=/home/usr/Desktop/app,target=/srv  mozilla 
+sudo docker run  -it -e DISPLAY=$DISPLAY  -v /tmp/.X11-unix:/tmp/.X11-unix:rw --mount type=bind,source=$HOME,target=/srv  mozilla 
 ```
 resize shared memory 
 ```
